@@ -7,7 +7,7 @@ from pathlib import Path
 # ============================================================
 IMG_FRONT = "fotofrontal.jpeg"
 IMG_LEFT  = "fotoizquierda.jpeg"
-IMG_UP    = "fotoarriba.jpeg"   # (ojo: en tu screenshot anterior era fotorarriba.jpeg)
+IMG_UP    = "fotoarriba.jpeg"  
 
 USE_SIFT = True
 RATIO_TEST = 0.75
@@ -20,8 +20,8 @@ RANSAC_PROB_SUCCESS = 0.99
 N_CAP = 20000
 
 # Stitching quality
-FEATHER_RADIUS = 25     # más alto = transiciones más suaves
-CROP_BLACK = True       # recorta bordes negros al final
+FEATHER_RADIUS = 25    
+CROP_BLACK = True      
 
 # ============================================================
 # Utils I/O
