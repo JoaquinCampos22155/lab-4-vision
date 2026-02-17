@@ -1,0 +1,4 @@
+left_to_front: inliers 781/971
+up_to_front:   inliers 340/489
+feather_radius: 25
+crop_black: True
